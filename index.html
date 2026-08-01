@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080811" />
+    <title>OG BET | Slot Oyunları</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="OG BET ana sayfa">
+        <span class="brand-mark"><i></i><i></i><i></i></span>
+        <span class="brand-name"><b>OG</b><em>BET</em></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Ana menü">
+        <a href="#lobi">Lobi</a>
+        <a class="active" href="#oyun">Oyunlar</a>
+        <a href="#turnuvalar">Turnuvalar <span class="dot"></span></a>
+        <a href="#yardim">Yardım</a>
+      </nav>
+
+      <div class="account-actions">
+        <button class="icon-button sound-toggle" aria-label="Sesi aç/kapat" title="Sesi aç/kapat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l4 4V6L7 10H4Zm10.3-2.2a1 1 0 0 1 1.4 0A6 6 0 0 1 17.5 12a6 6 0 0 1-1.8 4.2 1 1 0 1 1-1.4-1.4A4 4 0 0 0 15.5 12a4 4 0 0 0-1.2-2.8 1 1 0 0 1 0-1.4Z"/></svg>
+        </button>
+        <button class="profile" aria-label="Hesabım">
+          <span class="avatar">M</span>
+          <span class="profile-copy"><small>Hoş geldin</small><strong>Misafir Oyuncu</strong></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="game-shell" id="oyun">
+        <div class="game-topline">
+          <a class="back-link" href="#lobi"><span>←</span> Oyun lobisine dön</a>
+          <div class="game-label"><span class="live-dot"></span> DEMO MODU</div>
+        </div>
+
+        <div class="game-layout">
+          <aside class="paytable-card" id="gameInfo" aria-label="Sembol kazanç tablosu">
+            <div class="paytable-title"><span>KAZANÇ TABLOSU</span><small>BAHİS KATSI</small></div>
+            <div class="paytable-head"><span>SEMBOL</span><span>3'LÜ</span><span>5'Lİ</span></div>
+            <ul class="paytable-list">
+              <li><span class="pay-symbol">🍒</span><b>2×</b><strong>6×</strong></li>
+              <li><span class="pay-symbol">🍋</span><b>3×</b><strong>9×</strong></li>
+              <li><span class="pay-symbol">🔔</span><b>4×</b><strong>12×</strong></li>
+              <li><span class="pay-symbol">💎</span><b>6×</b><strong>18×</strong></li>
+              <li><span class="pay-symbol">7</span><b>12×</b><strong>36×</strong></li>
+              <li class="top-payout"><span class="pay-symbol">🍀</span><b>20×</b><strong>60×</strong></li>
+            </ul>
+            <div class="paytable-note"><span>✦</span><p>4'lü eşleşme, 3'lü ödülün <b>1,7 katını</b> verir.</p></div>
+            <p class="paytable-foot">Aynı satırda 3 veya daha fazla eşleşme kazanır.</p>
+          </aside>
+
+          <section class="game-card" id="gameCard" data-game="slot" aria-label="OG BET SLOT MACHİNE slot oyunu">
+            <div class="game-card-header">
+              <div>
+                <p class="eyebrow" id="gameKicker">OG BET GAMES · 5 MAKARA · 3 ÇİZGİ</p>
+                <h1 id="gameTitle">OG BET SLOT MACHİNE</h1>
+              </div>
+              <button class="rules-button" id="rulesButton">ⓘ Oyun Kuralları</button>
+            </div>
+
+            <div class="slot-machine" aria-live="polite">
+              <div class="machine-glow"></div>
+              <div class="machine-sign"><span>★</span> LUCKY SPINS <span>★</span></div>
+              <div class="reels" id="reels">
+                <div class="reel" data-reel="0"><div class="symbol">🍒</div><div class="symbol">💎</div><div class="symbol">7</div></div>
+                <div class="reel" data-reel="1"><div class="symbol">🍋</div><div class="symbol">🔔</div><div class="symbol">💎</div></div>
+                <div class="reel" data-reel="2"><div class="symbol">7</div><div class="symbol">🍀</div><div class="symbol">🍒</div></div>
+                <div class="reel" data-reel="3"><div class="symbol">💎</div><div class="symbol">🍋</div><div class="symbol">🔔</div></div>
+                <div class="reel" data-reel="4"><div class="symbol">🍀</div><div class="symbol">7</div><div class="symbol">🍒</div></div>
+              </div>
+              <div class="payline payline-one"></div><div class="payline payline-two"></div><div class="payline payline-three"></div>
+              <div class="machine-footer"><span>OG BET</span><strong>SLOT MACHİNE</strong><span>OG BET</span></div>
+            </div>
+
+            <div class="slot-controls">
+              <div class="control-group">
+                <span class="control-label">BAHİS</span>
+                <div class="stepper">
+                  <button id="betDown" type="button" aria-label="Bahsi azalt">−</button>
+                  <label class="bet-input" for="betAmount"><span>₺</span><input id="betAmount" type="number" value="50" min="50" step="100" inputmode="decimal" aria-label="Bahis tutarı" /></label>
+                  <button id="betUp" type="button" aria-label="Bahsi artır">+</button>
+                </div>
+              </div>
+
+              <button class="spin-button" id="spinButton">
+                <span class="spin-icon">↻</span>
+                <span id="spinText">ÇEVİR</span>
+              </button>
+
+              <div class="control-group win-group">
+                <span class="control-label">KAZANÇ</span>
+                <strong id="winAmount">₺0,00</strong>
+              </div>
+            </div>
+            <p class="status" id="gameStatus">Şansını denemeye hazır mısın?</p>
+
+            <div class="game-view" id="minesPanel" data-game-panel="mines">
+              <div class="mines-overview"><div><span>MAYIN SAYISI</span><strong id="minesCountLabel">3</strong></div><div><span>GÜVENLİ KARE</span><strong id="minesSafeCount">0</strong></div><div><span>ANLIK ÇARPAN</span><strong id="minesMultiplier">1,00×</strong></div></div>
+              <div class="mines-board" id="minesBoard" aria-label="OG BET MİNES oyun tahtası"></div>
+              <div class="demo-controls mines-controls"><label><span>BAHİS</span><div><b>₺</b><input id="minesBet" type="number" value="50" min="50" step="50" inputmode="decimal" /></div></label><label><span>MAYIN</span><select id="minesCount"><option value="3">3</option><option value="5">5</option><option value="7">7</option></select></label><button class="game-action" id="minesStart" type="button">OYUNU BAŞLAT</button><button class="cashout-button" id="minesCashout" type="button" disabled>ÖDÜLÜ AL</button></div>
+              <p class="status" id="minesStatus">Bahsini ve mayın sayısını belirleyip oyunu başlat.</p>
+            </div>
+
+            <div class="game-view" id="bonanzaPanel" data-game-panel="bonanza">
+              <div class="bonanza-banner"><span>✦</span><div><small>TUMBLE ÖZELLİĞİ</small><strong>ŞEKER PATLAMASI</strong></div><span>✦</span></div>
+              <div class="bonanza-board" id="bonanzaBoard" aria-label="OG BET BONANZA oyun tahtası"></div>
+              <div class="demo-controls"><label><span>BAHİS</span><div><b>₺</b><input id="bonanzaBet" type="number" value="50" min="50" step="50" inputmode="decimal" /></div></label><button class="game-action wide" id="bonanzaSpin" type="button">TUMBLE BAŞLAT</button><div class="game-win"><span>KAZANÇ</span><strong id="bonanzaWin">₺0,00</strong></div></div>
+              <p class="status" id="bonanzaStatus">8 veya daha fazla aynı sembol, ödül kazandırır.</p>
+            </div>
+
+            <div class="game-view" id="dicePanel" data-game-panel="dice">
+              <div class="dice-stage"><div class="dice-orb" id="diceOrb">?</div><div class="dice-copy"><p>ZAR SONUCU</p><strong id="diceResult">—</strong><small id="diceChance">Kazanma şansı: %50</small></div></div>
+              <div class="dice-target"><div><span>HEDEF</span><strong id="diceTargetValue">50 ALTINDA</strong></div><input id="diceTarget" type="range" min="10" max="90" value="50" /><div><span>ÇARPAN</span><strong id="diceMultiplier">1,90×</strong></div></div>
+              <div class="demo-controls"><label><span>BAHİS</span><div><b>₺</b><input id="diceBet" type="number" value="50" min="50" step="50" inputmode="decimal" /></div></label><button class="game-action wide" id="diceRoll" type="button">ZARI AT</button><div class="game-win"><span>SON KAZANÇ</span><strong id="diceWin">₺0,00</strong></div></div>
+              <p class="status" id="diceStatus">Hedefini seç ve zarı at.</p>
+            </div>
+          </section>
+
+          <aside class="right-rail">
+            <section class="balance-card">
+              <div class="balance-heading"><span>DEMO BAKİYE</span><button id="addBalance" title="Demo bakiye ekle">+</button></div>
+              <strong id="balanceAmount">₺1.000,00</strong>
+              <div class="balance-progress"><i></i></div>
+              <small>Bu oyun yalnızca eğlence amaçlıdır.</small>
+            </section>
+
+            <section class="jackpot-card">
+              <span class="jackpot-sparkle">✦</span>
+              <p>GÜNÜN ÖDÜL HAVUZU</p>
+              <strong>₺250.000.000₺</strong>
+              <small>Yarın tekrar dene</small>
+            </section>
+
+            <section class="activity-card">
+              <div class="section-title"><span>CANLI KAZANANLAR</span><small><i></i> CANLI</small></div>
+              <ul id="winnersList">
+                <li><span class="winner-avatar purple">E</span><div><strong>Ece A.</strong><small>OG BET SLOT MACHİNE</small></div><b>+₺780.000,00</b></li>
+                <li><span class="winner-avatar orange">K</span><div><strong>Sefa B.</strong><small>OG BET SLOT</small></div><b>+₺195.500,00</b></li>
+                <li><span class="winner-avatar blue">S</span><div><strong>Onuray G.</strong><small>OG BET SLOT MACHİNE</small></div><b>+₺7.850.000,00</b></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <section class="games-section" id="lobi">
+        <div class="section-head"><div><p class="eyebrow">SIRADAKİ MACERAN</p><h2>Popüler oyunlar</h2></div><a href="#oyun">Tüm oyunları gör <span>→</span></a></div>
+        <div class="game-grid">
+          <button class="game-tile crown" data-game="mines" type="button"><span class="tile-tag">YENİ</span><div class="tile-icon">💣</div><h3>OG BET MİNES</h3><p>Mayından kaç, ödülü al</p></button>
+          <button class="game-tile cosmic" data-game="bonanza" type="button"><div class="tile-icon">🍬</div><h3>OG BET BONANZA</h3><p>Tumble kazançları</p></button>
+          <button class="game-tile jungle" data-game="dice" type="button"><div class="tile-icon">⚄</div><h3>OG BET DICE</h3><p>Hedefini seç, zarı at</p></button>
+          <button class="game-tile candy" data-game="slot" type="button"><div class="tile-icon">✦</div><h3>OG BET SLOT</h3><p>3 satırda eşleşme</p></button>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-backdrop" id="rulesModal" hidden>
+      <section class="rules-modal" role="dialog" aria-modal="true" aria-labelledby="rulesTitle">
+        <button class="close-modal" id="closeRules" type="button" aria-label="Kapat">×</button>
+        <p class="eyebrow">OG BET SLOT MACHİNE</p><h2 id="rulesTitle">Nasıl oynanır?</h2>
+        <p>Bahsini belirle ve ÇEVİR düğmesine bas. Aynı satırda üç veya daha fazla eşleşen sembol, demo bakiyene ödül ekler.</p>
+        <div class="payouts"><span>🍒 ×3 <b>2×</b></span><span>💎 ×3 <b>6×</b></span><span>7 ×3 <b>12×</b></span><span>🍀 ×3 <b>20×</b></span></div>
+        <button class="modal-action" id="startPlaying" type="button" onclick="this.closest('.modal-backdrop').hidden = true">Oyuna dön</button>
+      </section>
+    </div>
+
+    <footer><span>© 2026 OG BET</span><span>18+ · Sorumlu oyun yaklaşımımızı inceleyin</span><span>TR · TÜRKÇE</span></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
